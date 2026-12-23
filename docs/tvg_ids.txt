@@ -1,8 +1,8 @@
 # Danh sách tvg-id từ các nguồn trong nguonlps.txt
-# Cập nhật lúc: 2026-12-23 06:36:52
+# Cập nhật lúc: 2026-12-24 06:35:28
 
 ## Nguồn: https://iptv-epg.org/files/epg-de.xml
-# Tổng cộng: 437 ID
+# Tổng cộng: 382 ID
 1-2-3tv.de
 13THSTREET.de
 1899Hoffenheim.de
@@ -14,10 +14,8 @@ ARD-alpha.de
 ARTE.de
 AXNBlack.de
 AXNWhite.de
-Actionfilme.de
 AlJazeeraEnglish.de
 AnimalPlanet.de
-Artflix.de
 AsharqNews.de
 BBCWorld.de
 BR.de
@@ -32,19 +30,14 @@ BayernMünchen.de
 Beate-UhseTV.de
 Bergblick.de
 BibelTV.de
-Bild.de
 BlueHustler.de
 BonGusto.de
 BorussiaDortmund.de
 BorussiaMönchengladbach.de
-CEMTV.de
-CHANNEL21.de
 CNNInternational.de
 CartoonNetwork.de
 Cartoonito.de
 ChemnitzFernsehen.de
-Classica.de
-ClipMyHorseTV.de
 ComedyCentral.de
 Crime+Investigation.de
 CuriosityChannel.de
@@ -89,16 +82,12 @@ DeluxeLounge.de
 DeluxeMusic.de
 DeluxeRap.de
 DeluxeRock.de
-DeutschesKino.de
 DeutschesMusikFernsehen.de
 Discovery.de
-Disney+Select.de
 DisneyChannel.de
-DramaFilme.de
 DresdenFernsehen.de
 EDGESport.de
 EUROSTAR.de
-E_Entertainment.de
 EintrachtFrankfurt.de
 Espreso.de
 EuroD.de
@@ -107,20 +96,13 @@ EuroNRUS.de
 EuronewsItaliano.de
 Eurosport1.de
 Eurosport2.de
-Eurosport2Xtra.de
-ExtremeSports.de
 FCAugsburg.de
-FCBAYERNTVLIVE.de
 FCHeidenheim.de
 FCStPauli.de
 FCUnionBerlin.de
-FIXandFOXI.de
 FOLXMUSICTELEVISION.de
 FREEDOM.de
 FSVMainz05.de
-FUSSBALLTV1.de
-FUSSBALLTV2.de
-FUSSBALLTV3.de
 FashionTV.de
 FixAndFoxi.de
 France24english.de
@@ -128,7 +110,6 @@ France24francais.de
 FrankenFernsehen.de
 FriesischerRundfunk.de
 GEO.de
-HAUPTSTADTTV.de
 HGTV.de
 HISTORY.de
 HSE.de
@@ -137,9 +118,7 @@ HaberTurk.de
 Hamburg1.de
 Heimatkanal.de
 HolsteinKiel.de
-INPLUS.de
 Jukebox.de
-Junior.de
 JustCooking.de
 KTV.de
 KabelEins.de
@@ -149,11 +128,9 @@ Kanal7.de
 KiKA.de
 Kinomir.de
 KinoweltTV.de
-Komödien.de
 L-TV.de
 LAUSITZWELLE.de
 LeipzigFernsehen.de
-Lokal-TV.de
 Lustpur.de
 MDRSachsen-Anhalt.de
 MDRSachsen.de
@@ -171,7 +148,6 @@ MTVLive.de
 MagentaMusik1.de
 MagentaMusik2.de
 MarcoPoloTV.de
-MeineAufnahmen.de
 MoreThanSportsTV.de
 N24Doku.de
 NDR.de
@@ -190,7 +166,6 @@ Nick.de
 NickComedyCentral+1.de
 NickJr.de
 Nicktoons.de
-OF-TV.de
 OK4.de
 OK54 Trier.de
 OKTVLudwigshafen.de
@@ -202,7 +177,6 @@ OUTtv.de
 OberpfalzTV.de
 OneTerra.de
 OstWest.de
-PearlTV.de
 PenthousePassion.de
 PlayboyEurope.de
 ProSieben.de
@@ -210,19 +184,11 @@ ProSiebenFUN.de
 ProSiebenMAXX.de
 ProSiebenSat1UHD.de
 QVC.de
-QVCZWEI.de
 QwestTV.de
 RBLeipzig.de
 RFHRegionalfernsehenHarz.de
 RFO.de
-RNF.de
 RTF1.de
-RTL+LIVE1.de
-RTL+LIVE2.de
-RTL+LIVE3.de
-RTL+LIVE4.de
-RTL+LIVE5.de
-RTL+LIVE6.de
 RTL.de
 RTLCrime.de
 RTLHBNDS.de
@@ -235,7 +201,6 @@ RTLUHD.de
 RTLZWEI.de
 RTLplus.de
 RTLup.de
-RTRPlaneta.de
 RadioBremenTV.de
 RaiDue.de
 RaiTre.de
@@ -243,11 +208,9 @@ RaiUno.de
 RedBullTV.de
 RegioTV.de
 RennsteigTV.de
-Rhein-MainTV.de
 RiC.de
 RockAntenne.de
 RomanceTV.de
-RomantischeFilme.de
 SAT1.de
 SAT1Bayern.de
 SAT1GOLD.de
@@ -265,27 +228,21 @@ SWRBW.de
 SWRRP.de
 SchlagerDeluxe.de
 SchlagerparadiesTV.de
-Scooore.de
-ServusTVMotorsport.de
 ShowMax.de
 ShowTurk.de
 Silverline.de
 SkyAtlantic.de
 SkyCinemaAction.de
-SkyCinemaBestOf.de
 SkyCinemaBlockbuster.de
 SkyCinemaClassics.de
 SkyCinemaFeelgood.de
 SkyCinemaHighlights.de
 SkyCinemaPremiere.de
-SkyCinemaPremieren+24.de
-SkyComedy.de
 SkyCrime.de
 SkyDocumentaries.de
 SkyKrimi.de
 SkyNature.de
 SkyOne.de
-SkyReplay.de
 SkySciFi.de
 SkyShowcase.de
 SkySport1.de
@@ -314,10 +271,6 @@ SkySportBundesligaUHD.de
 SkySportF1.de
 SkySportGolf.de
 SkySportKompakt1.de
-SkySportKompakt2.de
-SkySportKompakt3.de
-SkySportKompakt4.de
-SkySportKompakt5.de
 SkySportMix.de
 SkySportNews.de
 SkySportPremierLeague.de
@@ -345,7 +298,6 @@ Sport8-myTeamTV.de
 Sport9-myTeamTV.de
 SportFree-myTeamTV.de
 Sportdeutschlandtv.de
-SportdigitalFUSSBALL2.de
 StingrayClassica.de
 StingrayDJAZZ.de
 StingrayiConcerts.de
@@ -364,7 +316,6 @@ TVPolonia.de
 TVWestsachsen.de
 Tele5.de
 TeleBomTeleDom.de
-TestkanalH01.de
 TestkanalI01.de
 TestkanalI03.de
 TestkanalL01.de
@@ -374,17 +325,14 @@ TestkanalL04.de
 TestkanalL05.de
 TestkanalL06.de
 TestkanalL07.de
-Thriller.de
 Travelxp.de
 ULKETV.de
 UniversalTV.de
-Utopja.de
 VFLBochum.de
 VFLWolfsburg.de
 VOX.de
 VOXup.de
 VfBStuttgart.de
-VolksmusikTV.de
 WDR.de
 WDRAachen.de
 WDRBielefeld.de
@@ -398,14 +346,12 @@ WDRMunster.de
 WDRSiegen.de
 WDRWuppertal.de
 WELT.de
-WWTV.de
 WaidwerkTV.de
 WarnerTVComedy.de
 WarnerTVFilm.de
 WarnerTVSerie.de
 WeltderWunder.de
 WerderBremen.de
-WorldofFreesports.de
 Xplore.de
 ZDF.de
 ZDFinfo.de
@@ -426,7 +372,6 @@ hr.de
 iTVN.de
 munchentv.de
 n-tv.de
-nrwision.de
 phoenix.de
 rbbBerlin.de
 rbbBrandenburg.de
@@ -441,5 +386,5 @@ wedosports.de
 wettercomTV.de
 zdf_neo.de
 
-=== Tổng cộng tất cả nguồn: 437 ID ===
+=== Tổng cộng tất cả nguồn: 382 ID ===
 === Thành công: 1 | Thất bại: 2 ===
