@@ -1,8 +1,8 @@
 # Danh sách tvg-id từ các nguồn trong nguonlps.txt
-# Cập nhật lúc: 2026-12-24 06:35:28
+# Cập nhật lúc: 2026-12-25 06:17:38
 
 ## Nguồn: https://iptv-epg.org/files/epg-de.xml
-# Tổng cộng: 382 ID
+# Tổng cộng: 383 ID
 1-2-3tv.de
 13THSTREET.de
 1899Hoffenheim.de
@@ -272,6 +272,7 @@ SkySportF1.de
 SkySportGolf.de
 SkySportKompakt1.de
 SkySportMix.de
+SkySportNFL.de
 SkySportNews.de
 SkySportPremierLeague.de
 SkySportTennis.de
@@ -386,5 +387,5 @@ wedosports.de
 wettercomTV.de
 zdf_neo.de
 
-=== Tổng cộng tất cả nguồn: 382 ID ===
+=== Tổng cộng tất cả nguồn: 383 ID ===
 === Thành công: 1 | Thất bại: 2 ===
