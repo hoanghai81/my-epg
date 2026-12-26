@@ -1,5 +1,5 @@
 # Danh sách tvg-id từ các nguồn trong nguonlps.txt
-# Cập nhật lúc: 2026-12-26 06:14:17
+# Cập nhật lúc: 2026-12-27 05:30:52
 
 ## Nguồn: https://iptv-epg.org/files/epg-de.xml
 # Tổng cộng: 2022 ID
